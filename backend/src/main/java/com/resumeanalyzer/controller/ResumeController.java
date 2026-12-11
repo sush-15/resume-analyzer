@@ -80,10 +80,7 @@ public class ResumeController {
         return ResponseEntity.ok(Map.of("message", "Resume deleted successfully"));
     }
 
-    /**
-     * Re-run ATS scoring, AI feedback, and job matching for an existing resume.
-     * Useful when the user wants fresh analysis (e.g., after job list changes).
-     */
+   
     @PostMapping("/{resumeId}/reanalyze")
     public ResponseEntity<Map<String, Object>> reanalyzeResume(
             @PathVariable Long resumeId, Authentication authentication) {
