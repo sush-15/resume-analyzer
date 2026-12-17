@@ -82,7 +82,7 @@ public class DataInitializer {
                 Job.ExperienceLevel.FRESHER, Job.JobType.INTERNSHIP, "Bangalore, India"
             ));
 
-            log.info("✅ Seeded 8 sample jobs successfully.");
+            log.info(" Seeded 8 sample jobs successfully.");
         };
     }
 
